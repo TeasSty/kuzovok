@@ -57,7 +57,7 @@ section[id], footer[id] { scroll-margin-top: 20px; }
   width: 167%;
   height: auto;
   left: -16.3%;
-  top: -110%;
+  top: -66%;
 }
 
 nav {
@@ -95,6 +95,18 @@ nav a:hover, .contacts a:hover { text-decoration: underline; }
   position: absolute;
   inset: 0;
   background: linear-gradient(90deg, #1b1a19 0%, #1b1a19 51%, #1b1a19 60%, transparent 76%);
+}
+
+.hero-photo::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  bottom: 0;
+  width: 68%;
+  aspect-ratio: 6.8;
+  background: url("assets/vk-cover.jpg") left bottom / 100% auto no-repeat;
+  mask-image: linear-gradient(180deg, transparent, black 64%);
 }
 
 .hero-inner {
@@ -183,9 +195,10 @@ address { font-style: normal; }
   .header-inner { min-height: 0; flex-wrap: wrap; padding-block: 12px 14px; gap: 12px 20px; }
   nav { font-size: .94rem; }
   .hero { display: flex; flex-direction: column-reverse; }
+  .hero-photo::before { display: none; }
   .hero-inner { min-height: 0; padding-block: 30px 21px; }
   .hero-photo { position: relative; aspect-ratio: 1.6; }
-  .hero-photo img { width: 224%; max-width: none; margin-left: -124%; object-position: right 26%; }
+  .hero-photo img { width: 280%; max-width: none; margin-left: -180%; object-position: right 26%; }
   .hero-photo::after {
     background: linear-gradient(180deg, #1b1a19 0%, transparent 23%),
                 linear-gradient(90deg, #1b1a19, transparent 47%);
