@@ -1,0 +1,199 @@
+:root {
+  color-scheme: dark;
+  --dark: #181818;
+  --paper: #eeece7;
+  --orange: #ff7600;
+  --rule: #77736e;
+  --gutter: clamp(20px, 6vw, 104px);
+  font: 16px/1.45 Arial, "Helvetica Neue", sans-serif;
+  color: var(--paper);
+  background: var(--dark);
+}
+
+* { box-sizing: border-box; }
+body, figure, p, h1, h2 { margin: 0; }
+a { color: inherit; text-underline-offset: .25em; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+img { display: block; }
+section[id], footer[id] { scroll-margin-top: 20px; }
+
+.wrap {
+  width: min(100% - var(--gutter) * 2, 1440px);
+  margin-inline: auto;
+}
+
+.skip {
+  position: absolute;
+  z-index: 3;
+  left: 20px;
+  top: 0;
+  padding: .6rem 1rem;
+  background: var(--paper);
+  color: var(--dark);
+  transform: translateY(-120%);
+}
+.skip:focus { transform: translateY(8px); }
+
+.header-inner {
+  min-height: 96px;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  display: block;
+  position: relative;
+  width: clamp(168px, 24vw, 280px);
+  aspect-ratio: 4.12;
+  overflow: hidden;
+  flex: none;
+}
+
+.brand img {
+  position: absolute;
+  width: 167%;
+  height: auto;
+  left: -16.3%;
+  top: -110%;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(14px, 3.2vw, 52px);
+}
+
+nav a, .contacts a { text-decoration: none; }
+nav a:hover, .contacts a:hover { text-decoration: underline; }
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #1b1a19;
+}
+
+.hero-photo {
+  overflow: hidden;
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+}
+
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+}
+
+.hero-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #1b1a19 0%, #1b1a19 51%, #1b1a19 60%, transparent 76%);
+}
+
+.hero-inner {
+  min-height: clamp(475px, 53vw, 740px);
+  padding-block: clamp(52px, 6.5vw, 106px) 65px;
+}
+
+.location, .hero-note { font-size: clamp(1.05rem, 2.15vw, 1.65rem); }
+
+h1 {
+  margin-block: 16px 12px;
+  max-width: 13em;
+  font-size: clamp(2.6rem, 5.85vw, 6rem);
+  line-height: .99;
+  letter-spacing: -.05em;
+  font-weight: 700;
+}
+
+.button {
+  display: inline-block;
+  margin-top: clamp(23px, 3vw, 40px);
+  padding: .62em 1.14em;
+  border-radius: 4px;
+  background: var(--orange);
+  color: #181818;
+  font-size: clamp(1rem, 2vw, 1.45rem);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button:hover { background: #ff922f; }
+.button:focus-visible { outline-color: var(--paper); }
+
+.works {
+  padding-block: clamp(32px, 3.6vw, 68px);
+  background: var(--paper);
+  color: var(--dark);
+}
+
+.work-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.88fr) minmax(0, 1fr);
+  gap: clamp(24px, 3vw, 48px);
+  align-items: center;
+}
+
+.work-layout figure img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.8;
+  object-fit: cover;
+  object-position: center 39%;
+}
+
+figcaption { margin-top: .55rem; }
+h2 {
+  font-size: clamp(1.65rem, 3.55vw, 3.6rem);
+  line-height: 1.05;
+  letter-spacing: -.04em;
+}
+
+.work-description p, .information p { font-size: clamp(1rem, 2vw, 1.48rem); }
+.work-description p { margin-block: 1rem; }
+.text-link { display: inline-block; font-weight: 600; }
+
+.information {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  padding-block: clamp(31px, 4vw, 57px);
+}
+
+.information h2 { margin-bottom: .55rem; font-size: clamp(1.6rem, 3.3vw, 3rem); }
+
+.contacts {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px 24px;
+  padding-block: 22px 34px;
+  border-top: 1px solid var(--rule);
+}
+address { font-style: normal; }
+
+@media (max-width: 720px) {
+  .header-inner { min-height: 0; flex-wrap: wrap; padding-block: 12px 14px; gap: 12px 20px; }
+  nav { font-size: .94rem; }
+  .hero { display: flex; flex-direction: column-reverse; }
+  .hero-inner { min-height: 0; padding-block: 30px 21px; }
+  .hero-photo { position: relative; aspect-ratio: 1.6; }
+  .hero-photo img { width: 224%; max-width: none; margin-left: -124%; object-position: right 26%; }
+  .hero-photo::after {
+    background: linear-gradient(180deg, #1b1a19 0%, transparent 23%),
+                linear-gradient(90deg, #1b1a19, transparent 47%);
+  }
+  .work-layout, .information { grid-template-columns: 1fr; }
+  .work-layout figure img { aspect-ratio: 1.4; }
+}
+
+@media (max-width: 370px) {
+  h1 { font-size: 2.22rem; }
+}
