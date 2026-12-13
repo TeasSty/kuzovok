@@ -106,7 +106,9 @@ nav a:hover, .contacts a:hover { text-decoration: underline; }
   width: 68%;
   aspect-ratio: 6.8;
   background: url("assets/vk-cover.jpg") left bottom / 100% auto no-repeat;
-  mask-image: linear-gradient(180deg, transparent, black 64%);
+  mask-image: linear-gradient(180deg, transparent, black 64%),
+              linear-gradient(90deg, black 38%, transparent 68%);
+  mask-composite: intersect;
 }
 
 .hero-inner {
@@ -201,7 +203,7 @@ address { font-style: normal; }
   .hero-photo img { width: 280%; max-width: none; margin-left: -180%; object-position: right 26%; }
   .hero-photo::after {
     background: linear-gradient(180deg, #1b1a19 0%, transparent 23%),
-                linear-gradient(90deg, #1b1a19, transparent 47%);
+                linear-gradient(90deg, #1b1a19 8%, transparent 36%);
   }
   .work-layout, .information { grid-template-columns: 1fr; }
   .work-layout figure img { aspect-ratio: 1.4; }
