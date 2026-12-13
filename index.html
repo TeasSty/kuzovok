@@ -7,6 +7,7 @@
   <meta name="theme-color" content="#181818">
   <title>Кузовок — кузовной ремонт и покраска в Вологде</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
@@ -15,11 +16,24 @@
       <a class="brand" href="./" aria-label="Кузовок — главная">
         <img src="assets/vk-cover.jpg" alt="" width="1920" height="768">
       </a>
-      <nav aria-label="По сайту">
-        <a href="#works">Работы</a>
+      <nav class="desktop-nav" aria-label="По сайту">
         <a href="#services">Услуги</a>
+        <a href="#works">Работы</a>
+        <a href="#shop">Товары</a>
+        <a href="#about">О мастерской</a>
         <a href="#contacts">Контакты</a>
       </nav>
+      <details class="mobile-menu">
+        <summary><span class="menu-icon" aria-hidden="true"></span>Меню</summary>
+        <nav aria-label="Мобильное меню">
+          <a href="#services">Услуги</a>
+          <a href="#works">Работы</a>
+          <a href="#shop">Товары</a>
+          <a href="#about">О мастерской</a>
+          <a href="#faq">Вопросы</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+      </details>
     </div>
   </header>
   <main id="main">
@@ -34,34 +48,162 @@
         <a class="button" href="https://vk.me/kuzovchic">Отправить фото в VK</a>
       </div>
     </section>
-    <section class="works" id="works" aria-label="Пример работы">
-      <div class="wrap work-layout">
-        <figure>
-          <img src="assets/vk-audi.jpg" alt="Кузов Audi после грунтования. Стёкла и зеркало закрыты перед покраской." width="640" height="1138" loading="lazy">
-          <figcaption>Подготовка к покраске</figcaption>
-        </figure>
-        <div class="work-description">
-          <h2>Audi. Устранение коррозии</h2>
-          <p>Зачистили повреждённые участки и подготовили кузов к покраске.</p>
-          <a class="text-link" href="https://vk.ru/wall-74789404_9099">Фотоотчёт в VK <span aria-hidden="true">↗</span></a>
+    <section class="band services" id="services" aria-labelledby="services-title">
+      <div class="wrap section-layout">
+        <div>
+          <h2 id="services-title">Услуги</h2>
+          <p>От покраски одной детали до восстановления кузова после ДТП.</p>
+        </div>
+        <div class="service-list">
+          <details>
+            <summary>Покраска отдельных деталей</summary>
+            <p>Подготовим поверхность и покрасим повреждённый элемент кузова.</p>
+          </details>
+          <details>
+            <summary>Полная покраска кузова</summary>
+            <p>Обсудим состояние кузова на осмотре и согласуем объём подготовки и окраски.</p>
+          </details>
+          <details>
+            <summary>Восстановление после ДТП</summary>
+            <p>Осмотрим повреждения и определим, какие элементы можно восстановить и где нужна замена.</p>
+          </details>
+          <details>
+            <summary>Сварка порогов, арок и днища</summary>
+            <p>После осмотра согласуем ремонт или замену повреждённых участков.</p>
+          </details>
+          <details>
+            <summary>Устранение коррозии</summary>
+            <p>Оценим глубину повреждения и подберём способ восстановления кузовного элемента.</p>
+          </details>
+          <details>
+            <summary>Полировка кузова</summary>
+            <p>Специалист оценит состояние покрытия и подскажет, какие дефекты можно убрать полировкой.</p>
+          </details>
         </div>
       </div>
     </section>
-    <div class="wrap information">
-      <section id="services" aria-labelledby="services-title">
-        <h2 id="services-title">Услуги</h2>
-        <p>Кузовной ремонт · Покраска · Сварка</p>
-      </section>
-      <section aria-labelledby="process-title">
-        <h2 id="process-title">Как работаем</h2>
-        <p>Осмотр → Согласование → Фотоотчёт</p>
-      </section>
-    </div>
+    <section class="band works" id="works" aria-labelledby="works-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="works-title">Работы мастерской</h2>
+          <a class="text-link" href="https://vk.ru/albums-74789404">Все фото в VK <span aria-hidden="true">↗</span></a>
+        </div>
+        <article class="work-layout">
+          <figure>
+            <img src="assets/vk-audi.jpg" alt="Загрунтованный кузов Audi с укрытыми стёклами и зеркалом" width="640" height="1138" loading="lazy">
+            <figcaption>Подготовка к покраске</figcaption>
+          </figure>
+          <div class="work-description">
+            <h3>Audi. Устранение коррозии</h3>
+            <p>Зачистили поражённые участки, подготовили поверхность и загрунтовали кузов.</p>
+            <a class="text-link" href="https://vk.ru/wall-74789404_9099">Смотреть фотоотчёт <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <div class="case-pair">
+          <article>
+            <img src="assets/vk-tiguan.jpg" alt="Tiguan в мастерской перед окраской" width="540" height="304" loading="lazy">
+            <h3>Tiguan. Подготовка кузова</h3>
+            <p>Разобрали двери, зачистили сколы и подготовили стыки перед окраской.</p>
+            <a class="text-link" href="https://vk.ru/wall-74789404_9091">Фото Tiguan в VK <span aria-hidden="true">↗</span></a>
+          </article>
+          <article>
+            <img src="assets/vk-sills.jpg" alt="Металл порога на этапе кузовного ремонта" width="640" height="360" loading="lazy">
+            <h3>Восстановление порогов</h3>
+            <p>Евгений показывает, как выглядит работа с металлом перед антикоррозионной обработкой и окраской.</p>
+            <a class="text-link" href="https://vk.ru/wall-74789404_9094">Ремонт порогов в VK <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="band" id="process" aria-labelledby="process-title">
+      <div class="wrap">
+        <h2 id="process-title">Как проходит ремонт</h2>
+        <ol class="steps">
+          <li><h3>Обсуждаем по фото</h3><p>Пришлите снимки и укажите марку и модель. Сориентируем по объёму работ.</p></li>
+          <li><h3>Осматриваем машину</h3><p>На осмотре определим стоимость. Если понадобятся дополнительные работы, согласуем их заранее.</p></li>
+          <li><h3>Ремонтируем и показываем</h3><p>В процессе ремонта отправляем фотоотчёты, чтобы вы видели, что сделано.</p></li>
+        </ol>
+      </div>
+    </section>
+    <section class="band paper" id="shop" aria-labelledby="shop-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="shop-title">Товары</h2>
+          <a class="text-link" href="https://vk.ru/market-74789404?screen=group">Весь каталог в VK <span aria-hidden="true">↗</span></a>
+        </div>
+        <article class="product">
+          <img src="assets/vk-polo-door.jpg" alt="Задняя левая дверь Volkswagen Polo Sedan из каталога мастерской" width="540" height="959" loading="lazy">
+          <div>
+            <h3>Задняя левая дверь Volkswagen Polo Sedan</h3>
+            <p>Оригинальная деталь с небольшим дефектом. Фотографии крупным планом, актуальная цена и условия покупки — в карточке VK.</p>
+            <a class="button button-dark" href="https://vk.ru/market/product/dver-zadnyaya-levaya-polo-sedan-74789404-14094928">Открыть товар в VK <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="band" id="about" aria-labelledby="about-title">
+      <div class="wrap about-layout">
+        <div>
+          <h2 id="about-title">Евгений Ершов</h2>
+          <p>Более 20 лет занимается кузовным ремонтом и покраской автомобилей. В мастерской Евгений лично выполняет покраску и сварочные работы. Подготовкой и полировкой занимаются отдельные специалисты.</p>
+          <a class="text-link" href="https://vk.ru/wall-74789404_9096">О мастерской из первых рук <span aria-hidden="true">↗</span></a>
+        </div>
+        <img src="assets/vk-evgeny.jpg" alt="Евгений Ершов возле автомобиля в мастерской «Кузовок»" width="640" height="427" loading="lazy">
+      </div>
+    </section>
+    <section class="band paper" id="faq" aria-labelledby="faq-title">
+      <div class="wrap section-layout">
+        <h2 id="faq-title">Частые вопросы</h2>
+        <div class="service-list">
+          <details>
+            <summary>Можно ли оценить ремонт по фото?</summary>
+            <p>Да, фото помогают предварительно оценить объём работ. Точную стоимость определим после осмотра.</p>
+          </details>
+          <details>
+            <summary>Что сфотографировать для оценки?</summary>
+            <p>Сделайте общий снимок стороны автомобиля, крупный план повреждения и снимок под углом. Укажите марку и модель.</p>
+          </details>
+          <details>
+            <summary>Что если при ремонте найдутся скрытые повреждения?</summary>
+            <p>Работы сверх согласованного объёма заранее обсуждаем с вами.</p>
+          </details>
+          <details>
+            <summary>Можно ли оставить машину в мастерской?</summary>
+            <p>Да, на время ремонта автомобиль может находиться на территории мастерской. Детали обсудим при записи.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section class="band estimate" id="estimate" aria-labelledby="estimate-title">
+      <div class="wrap section-layout">
+        <div>
+          <h2 id="estimate-title">Покажите повреждение</h2>
+          <p>Подготовьте описание, затем приложите фотографии в сообщениях VK.</p>
+          <a class="button" href="https://vk.me/kuzovchic">Открыть сообщения VK</a>
+        </div>
+        <form class="estimate-form" hidden>
+          <label for="car">Марка и модель</label>
+          <input id="car" name="car" placeholder="Например, Volkswagen Polo" maxlength="100" required>
+          <label for="damage">Что повреждено</label>
+          <textarea id="damage" name="damage" rows="3" placeholder="Например, вмятина на правом крыле" maxlength="700" required></textarea>
+          <button type="submit" class="button button-outline">Скопировать описание для VK</button>
+          <p class="form-status" role="status"></p>
+          <label for="estimate-copy" hidden>Текст для копирования</label>
+          <textarea id="estimate-copy" class="estimate-copy" rows="5" readonly hidden></textarea>
+        </form>
+      </div>
+    </section>
   </main>
   <footer class="wrap contacts" id="contacts">
-    <address>Вологда, Железнодорожная, 41А</address>
-    <a href="tel:+79212316199">+7 (921) 231-61-99</a>
-    <a href="https://vk.me/kuzovchic">Написать в VK <span aria-hidden="true">↗</span></a>
+    <div>
+      <h2>Как нас найти</h2>
+      <address>Вологда, ул. Железнодорожная, 41А</address>
+    </div>
+    <div class="contact-links">
+      <a href="tel:+79212316199">+7 (921) 231-61-99</a>
+      <a href="https://vk.me/kuzovchic">Написать в VK <span aria-hidden="true">↗</span></a>
+      <a href="https://yandex.ru/maps/?text=%D0%92%D0%BE%D0%BB%D0%BE%D0%B3%D0%B4%D0%B0%2C%20%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D0%B0%D1%8F%2C%2041%D0%90">Открыть карту <span aria-hidden="true">↗</span></a>
+    </div>
   </footer>
 </body>
 </html>
